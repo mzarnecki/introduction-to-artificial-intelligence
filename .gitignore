@@ -226,3 +226,4 @@ __marimo__/
 ai-app-integration/*.py
 ai-app-integration/*.joblib
 supervised-vs-unsupervised-learning/nasa.csv
+houses.csv

@@ -225,3 +225,4 @@ __marimo__/
 .idea
 ai-app-integration/*.py
 ai-app-integration/*.joblib
+supervised-vs-unsupervised-learning/nasa.csv

@@ -224,6 +224,7 @@ __marimo__/
 
 .idea
 ai-app-integration/*.py
-ai-app-integration/*.joblib
+*.joblib
 supervised-vs-unsupervised-learning/nasa.csv
 houses.csv
+hyperparameter-tuning/industries.csv
